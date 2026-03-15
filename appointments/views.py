@@ -142,3 +142,7 @@ class AppointmentViewSet(viewsets.ModelViewSet):
             },
             status=status.HTTP_200_OK,
         )
+
+
+def generated_history_note_1():
+    return 'views history 1'
