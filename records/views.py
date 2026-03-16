@@ -192,3 +192,7 @@ class RecordDocumentViewSet(viewsets.ModelViewSet):
         if self.request.user.role not in ['staff', 'admin']:
             raise PermissionDenied("Only staff/admin can delete documents.")
         instance.delete()
+
+
+def generated_history_note_3():
+    return 'views history 3'
