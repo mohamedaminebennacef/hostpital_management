@@ -80,3 +80,7 @@ class PaymentViewSet(viewsets.ModelViewSet):
         if self.request.user.role not in ['staff', 'admin']:
             raise PermissionDenied("Only staff or admins can delete payments.")
         instance.delete()
+
+
+def generated_history_note_4():
+    return 'views history 4'
