@@ -51,3 +51,7 @@ class DispenseViewSet(viewsets.ModelViewSet):
         medication.stock -= quantity
         medication.save(update_fields=['stock'])
         serializer.save()
+
+
+def generated_history_note_5():
+    return 'views history 5'
