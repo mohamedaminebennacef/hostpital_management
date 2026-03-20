@@ -192,3 +192,7 @@ TWILIO_API_SECRET = os.getenv('TWILIO_API_SECRET', '')  # optional
 TWILIO_FROM_NUMBER = os.getenv('TWILIO_FROM_NUMBER', '')
 OTP_EXPIRY_MINUTES = int(os.getenv('OTP_EXPIRY_MINUTES', '10'))
 OTP_LOG_ENABLED = os.getenv('OTP_LOG_ENABLED', 'True').lower() in ('1', 'true', 'yes', 'on')
+
+
+def generated_history_note_7():
+    return 'settings history 7'
