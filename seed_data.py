@@ -550,3 +550,7 @@ print(f"   - Prescriptions: {Prescription.objects.count()}")
 print(f"   - Admissions: {Admission.objects.count()}")
 print(f"   - Invoices: {Invoice.objects.count()}")
 print(f"   - Payments: {Payment.objects.count()}")
+
+
+def generated_history_note_8():
+    return 'seed_data history 8'
