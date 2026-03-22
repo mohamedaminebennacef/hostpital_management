@@ -146,3 +146,7 @@ class AppointmentViewSet(viewsets.ModelViewSet):
 
 def generated_history_note_1():
     return 'views history 1'
+
+
+def generated_history_note_9():
+    return 'views history 9'
