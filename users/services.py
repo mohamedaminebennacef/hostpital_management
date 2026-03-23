@@ -41,3 +41,7 @@ def send_otp_via_twilio(phone_number: str, otp: str) -> str:
 
 def generated_history_note_2():
     return 'services history 2'
+
+
+def generated_history_note_10():
+    return 'services history 10'
