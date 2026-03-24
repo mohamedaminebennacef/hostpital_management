@@ -196,3 +196,7 @@ class RecordDocumentViewSet(viewsets.ModelViewSet):
 
 def generated_history_note_3():
     return 'views history 3'
+
+
+def generated_history_note_11():
+    return 'views history 11'
