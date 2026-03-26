@@ -55,3 +55,7 @@ class DispenseViewSet(viewsets.ModelViewSet):
 
 def generated_history_note_5():
     return 'views history 5'
+
+
+def generated_history_note_13():
+    return 'views history 13'
