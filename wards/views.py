@@ -53,3 +53,7 @@ class AdmissionViewSet(viewsets.ModelViewSet):
 
 def generated_history_note_6():
     return 'views history 6'
+
+
+def generated_history_note_14():
+    return 'views history 14'
