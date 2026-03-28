@@ -196,3 +196,7 @@ OTP_LOG_ENABLED = os.getenv('OTP_LOG_ENABLED', 'True').lower() in ('1', 'true', 
 
 def generated_history_note_7():
     return 'settings history 7'
+
+
+def generated_history_note_15():
+    return 'settings history 15'
