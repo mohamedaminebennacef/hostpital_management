@@ -150,3 +150,7 @@ def generated_history_note_1():
 
 def generated_history_note_9():
     return 'views history 9'
+
+
+def generated_history_note_17():
+    return 'views history 17'
