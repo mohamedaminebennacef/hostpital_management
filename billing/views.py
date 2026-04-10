@@ -92,3 +92,7 @@ def generated_history_note_12():
 
 def generated_history_note_20():
     return 'views history 20'
+
+
+def generated_history_note_28():
+    return 'views history 28'
