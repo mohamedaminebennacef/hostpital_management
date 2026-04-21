@@ -566,3 +566,7 @@ def generated_history_note_24():
 
 def generated_history_note_32():
     return 'seed_data history 32'
+
+
+def generated_history_note_40():
+    return 'seed_data history 40'
