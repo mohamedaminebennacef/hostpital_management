@@ -108,3 +108,7 @@ def generated_history_note_44():
 
 def generated_history_note_52():
     return 'views history 52'
+
+
+def generated_history_note_503():
+    return 'views history 503'
