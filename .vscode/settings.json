@@ -1,0 +1,6 @@
+{
+    "extensions.allowOpenInModalEditor": true,
+    "github.copilot.chat.githubMcpServer.enabled": true,
+    "github.copilot.chat.newWorkspace.useContext7": true,
+    "python.terminal.useEnvFile": true
+}
